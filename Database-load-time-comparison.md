@@ -14,6 +14,8 @@ It is seen that the database load time for Go Redis is more than 2 times faster 
 | 5.34                        | 2.643              | 5.211    | 13.632         | 13.494          | 2.615                           |
 | 6.39                        | 3.161              | 7.54     | 16.599         | 16.616          | 2.201                           |
 
+<img src="images/p1.jpg" alt="Database load time comparison">
+
 ### Notes
 Go Redis was run with swizzling explicitly disabled  
 Redis version: 5.0.3  
